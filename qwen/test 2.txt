@@ -1,0 +1,299 @@
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45]},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'sequence': 'ATCG', 'quality_scores': [30, 35, 40, 45], 'passed': True, 'avg_quality': 37.5}
+        ]
+        self.assertEqual(result, expected)
+
+    def test_empty_list(self):
+        reads = []
+        result = filter_genomic_reads(reads)
+        self.assertEqual(result, [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'sequence': 'ATCG'},
+            {'sequence': 'GCTA', 'quality_scores': [10, 15, 20, 25]}
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        expected = [
+            {'
+------------------------------------------------------------------------------------------
+Mean time: 5,685s
+Input tokens:186
+Output tokens: 256
+vel:45,024 tokens /s
+is Python?: yes
+correctness: Perfect done
+
+
+Comment: by my fault, the max tokens where 256 tokens, so the answer is not completed in the last function, but it is correct what I expected it would have continued like tests before

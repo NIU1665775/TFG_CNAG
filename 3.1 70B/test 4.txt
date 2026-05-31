@@ -1,0 +1,66 @@
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points = np.array(points)
+    return np.linalg.norm(points[:, None] - points, axis=2)
+------------------------------------------------------------------------------------------
+Mean time: 1,90s
+Input tokens:176
+Output tokens: 40
+vel:21,048 tokens /s
+is Python3?: yes
+correctness: Best answer possible

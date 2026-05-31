@@ -1,0 +1,307 @@
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+import unittest
+from your_module import filter_genomic_reads  # replace 'your_module' with the actual module name
+
+class TestFilterGenomicReads(unittest.TestCase):
+
+    def test_valid_input(self):
+        reads = [
+            {'quality_scores': [30, 40, 50]},
+            {'quality_scores': [10, 20, 30]},
+            {'quality_scores': [60, 70, 80]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True, 'avg_quality': 40.0},
+            {'quality_scores': [60, 70, 80], 'passed': True, 'avg_quality': 70.0}
+        ]
+        self.assertEqual(filter_genomic_reads(reads), expected_result)
+
+    def test_empty_list(self):
+        reads = []
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_missing_quality_scores(self):
+        reads = [
+            {'other_key': 'value'},
+            {'quality_scores': []},
+            {'quality_scores': [30, 40, 50]}
+        ]
+        expected_result = [
+            {'quality_scores': [30, 40, 50], 'passed': True
+
+------------------------------------------------------------------------------------------
+Mean time: 9,89s
+Input tokens:188
+Output tokens: 256
+vel:25,88 tokens /s
+is Python?: yes
+correctness: Perfect done

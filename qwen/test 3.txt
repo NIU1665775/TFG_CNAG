@@ -1,0 +1,86 @@
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+------------------------------------------------------------------------------------------
+Mean time: 2.016s
+Input tokens:140
+Output tokens: 77
+vel:38,187 tokens /s
+is sql?: yes
+correctness: perfect.

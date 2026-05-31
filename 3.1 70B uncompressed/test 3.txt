@@ -1,0 +1,88 @@
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+SELECT DISTINCT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed' AND i.stock_count > 0
+GROUP BY u.name, u.email
+HAVING SUM(o.amount * i.price) > 500;
+
+------------------------------------------------------------------------------------------
+Mean time: 2.97s
+Input tokens:141
+Output tokens: 76
+vel:25,56 tokens /s
+is sql?: yes
+correctness: Same error as the compressed versión
+Human Intervention: 1
