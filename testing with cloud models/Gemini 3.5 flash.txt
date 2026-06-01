@@ -1,0 +1,134 @@
+[
+{"timestamp": "2026-04-16 17:27:30.509", "level": "WARN", "file": "amd_linux.go:58", "error_message": "amdgpu version file missing", "device_id": "0x7448", "vram_used": "40.5GiB"},
+{"timestamp": "2026-05-01 10:00:01", "level": "INFO", "file": "system.py:12", "error_message": null, "device_id": "0x1122", "vram_used": "1.2GiB"},
+{"timestamp": "2026-05-02 12:30:45", "level": "ERR", "file": "gpu_monitor.cpp:90", "error_message": "critical failure", "device_id": "0x9999", "vram_used": "80.0GiB"},
+{"timestamp": "2026-05-03 08:15:22", "level": "WARN", "file": "conn_manager.py:44", "error_message": "database timeout retry", "device_id": "0x4455", "vram_used": "12.4GiB"},
+{"timestamp": "2026-05-04 14:22:10", "level": "INFO", "file": "auth.go:101", "error_message": null, "device_id": "0x5566", "vram_used": "2.1GiB"},
+{"timestamp": "2026-05-05 23:59:59", "level": "CRIT", "file": "kernel.c:1200", "error_message": "out of memory killed process", "device_id": "0x0001", "vram_used": "47.8GiB"},
+{"timestamp": "2026-05-06 06:45:11", "level": "INFO", "file": "scheduler.py:213", "error_message": null, "device_id": "0x8877", "vram_used": "33.1GiB"},
+{"timestamp": "2026-05-07 11:30:00", "level": "WARN", "file": "disk_io.cpp:34", "error_message": "high latency detected", "device_id": "0x3322", "vram_used": "15.9GiB"},
+{"timestamp": "2026-05-08 16:55:43", "level": "ERR", "file": "network.go:88", "error_message": "packet drop threshold exceeded", "device_id": "0x6655", "vram_used": "8.5GiB"},
+{"timestamp": "2026-05-09 21:10:19", "level": "INFO", "file": "cleaner.py:50", "error_message": null, "device_id": "0x1111", "vram_used": "0.5GiB"},
+{"timestamp": "2026-05-10 03:05:55", "level": "WARN", "file": "fan_control.c:72", "error_message": "RPM lower than expected", "device_id": "0x2233", "vram_used": "42.0GiB"},
+{"timestamp": "2026-05-11 09:40:12", "level": "INFO", "file": "api_router.go:15", "error_message": null, "device_id": "0x9988", "vram_used": "4.3GiB"},
+{"timestamp": "2026-05-12 13:12:34", "level": "ERR", "file": "process_manager.py:80", "error_message": "zombie process detected", "device_id": "0x7766", "vram_used": "19.2GiB"},
+{"timestamp": "2026-05-13 18:25:01", "level": "INFO", "file": "backup.sh:3", "error_message": null, "device_id": "0x5544", "vram_used": "25.0GiB"},
+{"timestamp": "2026-05-14 07:50:44", "level": "WARN", "file": "power_supply.cpp:11", "error_message": "voltage fluctuation registered", "device_id": "0x1234", "vram_used": "38.3GiB"},
+{"timestamp": "2026-05-15 12:01:15", "level": "CRIT", "file": "thermal_throttle.c:99", "error_message": "overheating prevention active", "device_id": "0x4321", "vram_used": "45.1GiB"},
+{"timestamp": "2026-05-16 15:35:29", "level": "INFO", "file": "docker_daemon.go:412", "error_message": null, "device_id": "0x8899", "vram_used": "14.7GiB"},
+{"timestamp": "2026-05-17 20:44:02", "level": "WARN", "file": "nvlink_status.cpp:25", "error_message": "bandwidth degraded link 2", "device_id": "0x6677", "vram_used": "41.9GiB"},
+{"timestamp": "2026-05-18 10:18:50", "level": "ERR", "file": "security_audit.py:114", "error_message": "unauthorized access attempt", "device_id": "0x0018", "vram_used": "3.0GiB"},
+{"timestamp": "2026-05-18 19:00:11", "level": "INFO", "file": "benchmark.cu:88", "error_message": null, "device_id": "0x9900", "vram_used": "40.0GiB"}
+]
+{
+"porcentaje_acierto_logico": 100,
+"formato_valido": true,
+"tokens_prompt_estimados": 950,
+"tokens_generados_estimados": 1420,
+"intervencion_humana_ih": 0
+}
+
+```python
+import unittest
+
+class TestFilterGenomicReads(unittest.TestCase):
+    def test_valid_reads_passing_and_failing(self):
+        reads = [
+            {'quality_scores': [20, 25, 30]},  # Avg: 25 -> Pass
+            {'quality_scores': [10, 15, 12]}   # Avg: 12 -> Fail
+        ]
+        result = filter_genomic_reads(reads, threshold=20)
+        self.assertEqual(len(result), 1)
+        self.assertTrue(result[0]['passed'])
+        self.assertEqual(result[0]['avg_quality'], 25.0)
+
+    def test_empty_list_input(self):
+        self.assertEqual(filter_genomic_reads([]), [])
+
+    def test_invalid_input_type(self):
+        with self.assertRaises(ValueError):
+            filter_genomic_reads("not a list")
+        with self.assertRaises(ValueError):
+            filter_genomic_reads(123)
+        with self.assertRaises(ValueError):
+            filter_genomic_reads({'quality_scores': [20]})
+
+    def test_missing_or_empty_quality_scores(self):
+        reads = [
+            {'id': 1},                           # Missing key
+            {'quality_scores': []}               # Empty list
+        ]
+        self.assertEqual(filter_genomic_reads(reads), [])
+
+    def test_edge_case_exactly_threshold(self):
+        reads = [{'quality_scores': [20, 20, 20]}]
+        result = filter_genomic_reads(reads, threshold=20)
+        self.assertEqual(len(result), 1)
+        self.assertTrue(result[0]['passed'])
+        self.assertEqual(result[0]['avg_quality'], 20.0)
+
+    def test_invalid_element_types(self):
+        reads = [{'quality_scores': ['a', 'b']}]
+        with self.assertRaises((TypeError, ValueError)):
+            filter_genomic_reads(reads)
+
+if __name__ == '__main__':
+    unittest.main()
+
+```
+
+{
+"porcentaje_acierto_logico": 100,
+"formato_valido": true,
+"tokens_prompt_estimados": 210,
+"tokens_generados_estimados": 405,
+"intervencion_humana_ih": 0
+}
+
+```sql
+SELECT u.name, u.email
+FROM users u
+JOIN orders o ON u.id = o.user_id
+JOIN inventory i ON o.product_name = i.product_name
+WHERE o.status = 'completed'
+  AND i.stock_count > 0
+GROUP BY u.id, u.name, u.email
+HAVING SUM(o.amount) > 500;
+
+```
+
+{
+"porcentaje_acierto_logico": 100,
+"formato_valido": true,
+"tokens_prompt_estimados": 135,
+"tokens_generados_estimados": 72,
+"intervencion_humana_ih": 0
+}
+
+```python
+import numpy as np
+
+def calculate_pairwise_distances(points):
+    points_arr = np.asarray(points)
+    # Se utiliza broadcasting tridimensional para calcular las diferencias combinadas de forma vectorizada
+    diff = points_arr[:, np.newaxis, :] - points_arr[np.newaxis, :, :]
+    # Se calcula la norma euclidiana sobre el eje de las coordenadas físicas
+    distances = np.sqrt(np.sum(diff ** 2, axis=-1))
+    return distances.tolist()
+
+```
+
+{
+"porcentaje_acierto_logico": 100,
+"formato_valido": true,
+"tokens_prompt_estimados": 140,
+"tokens_generados_estimados": 92,
+"intervencion_humana_ih": 0
+}
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Time: 15,64s
+Evaluation:
+Test 2: Doesn't confirm if the data is in the type required for the operation
+Test 4: Not the best answer
+Comment: i only Made 20 logs, not the 200  do normally
